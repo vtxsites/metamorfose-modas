@@ -295,85 +295,80 @@
     }
 
   
-
-    /* TEMA DARK — identidade Metamorfose em ameixa profundo, roxo e turquesa */
+    /* TEMA BLACK — Metamorfose Modas | preserva estrutura, conteúdo e funcionalidades */
     :root {
-      --dark-bg: #17101B;
-      --dark-panel: #211627;
-      --dark-panel-2: #2B1B32;
-      --dark-border: rgba(190, 143, 197, .18);
-      --dark-text: #F7F1F8;
-      --dark-muted: #C4B6C9;
+      color-scheme: dark;
+      --brand-purple: #8B4B91;
+      --brand-turquoise: #45B9B5;
+      --brand-green: #91CF70;
+      --brand-lime: #D4DF65;
+      --ink: #F4EDF5;
+      --muted: #B8AEBB;
+      --paper: #100D13;
     }
-    body, body.bg-brand-lilac {
-      color: var(--dark-text) !important;
-      background: var(--dark-bg) !important;
-    }
+    body { color: #F4EDF5; background: #100D13; }
     #header {
-      background: rgba(23,16,27,.91) !important;
-      border-bottom: 1px solid var(--dark-border) !important;
-      box-shadow: 0 8px 30px rgba(0,0,0,.22) !important;
+      background: rgba(17,13,20,.94) !important;
+      border-bottom: 1px solid rgba(212,223,101,.14) !important;
+      box-shadow: 0 8px 30px rgba(0,0,0,.28) !important;
+      backdrop-filter: blur(16px);
     }
-    #mobile-menu { background: #211627 !important; border-color: var(--dark-border) !important; }
+    #mobile-menu { background: #19141D !important; border: 1px solid rgba(212,223,101,.14); }
     .hero-gradient {
-      background-color: #1C1321 !important;
+      background-color: #100D13 !important;
       background-image:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260' fill='none'%3E%3Cg transform='translate(52,48) rotate(-14)' fill='%23D4DF65' fill-opacity='.075'%3E%3Cpath d='M16.5 15.2C14.2 8.2 6.8 3.5 3.2 6.2C.2 8.5 2.4 15.6 9.6 17.2C12.5 17.8 15.1 16.8 16.5 15.2Z'/%3E%3Cpath d='M16.2 17.4C12.2 17.5 6.4 20.4 7.5 24.5C8.4 27.8 13.8 26.8 16.1 21.8C16.7 20.3 16.6 18.7 16.2 17.4Z'/%3E%3Cpath d='M19.5 15.2C21.8 8.2 29.2 3.5 32.8 6.2C35.8 8.5 33.6 15.6 26.4 17.2C23.5 17.8 20.9 16.8 19.5 15.2Z'/%3E%3Cpath d='M19.8 17.4C23.8 17.5 29.6 20.4 28.5 24.5C27.6 27.8 22.2 26.8 19.9 21.8C19.3 20.3 19.4 18.7 19.8 17.4Z'/%3E%3Crect x='17.2' y='10.5' width='1.6' height='13.5' rx='.8'/%3E%3C/g%3E%3C/svg%3E"),
-        radial-gradient(ellipse at 8% 12%, rgba(100,17,108,.34), transparent 43%),
-        radial-gradient(ellipse at 92% 86%, rgba(54,158,157,.15), transparent 42%),
-        linear-gradient(135deg, #24162B 0%, #17101B 58%, #172323 100%) !important;
-      background-repeat: repeat, no-repeat, no-repeat, no-repeat !important;
+        radial-gradient(ellipse at 10% 12%, rgba(100,17,108,.28), transparent 44%),
+        radial-gradient(ellipse at 90% 85%, rgba(54,158,157,.16), transparent 42%),
+        linear-gradient(135deg,#17101B 0%,#100D13 55%,#10191A 100%) !important;
     }
-    #sobre { background: linear-gradient(180deg,#211627 0%,#19121E 100%) !important; }
-    #loja { background: linear-gradient(180deg,#2A1B31 0%,#211627 100%) !important; }
+    #sobre { background: linear-gradient(180deg,#17121B 0%,#100D13 100%) !important; }
+    #loja { background: linear-gradient(180deg,#1B1520 0%,#151019 100%) !important; }
     section[aria-labelledby="avaliacoes-heading"] {
-      background: radial-gradient(circle at 90% 15%,rgba(54,158,157,.12),transparent 35%),#19121E !important;
+      background: radial-gradient(circle at 90% 15%,rgba(54,158,157,.10),transparent 35%),#100D13 !important;
     }
-    #contato { background: linear-gradient(180deg,#211627 0%,#2A1B31 100%) !important; }
-    section[aria-labelledby="horarios-heading"] { background:#19121E !important; }
-    footer { background:linear-gradient(135deg,#100B13 0%,#291631 58%,#130E18 100%) !important; }
+    section[aria-labelledby="avaliacoes-heading"] .bg-brand-dark {
+      background: linear-gradient(140deg,#35183B 0%,#4B1454 58%,#241329 100%) !important;
+      border-color: rgba(212,223,101,.30) !important;
+    }
+    #contato { background: linear-gradient(180deg,#17121B 0%,#211728 100%) !important; }
+    section[aria-labelledby="horarios-heading"] { background: #100D13 !important; }
+    footer { background: linear-gradient(135deg,#09070B 0%,#241329 58%,#100D13 100%) !important; border-top-color: #369E9D !important; }
 
-    /* Contraste tipográfico e superfícies */
-    [class~="text-brand-textDark"], [class~="text-brand-dark"] { color:#F7F1F8 !important; }
-    [class~="text-brand-textMuted"] { color:#C4B6C9 !important; }
-    [class~="text-brand-medium"] { color:#C58BCB !important; }
-    [class~="text-brand-lilacSoft"], [class~="text-brand-lilacSection"] { color:#F7F1F8 !important; }
-    [class~="bg-brand-lilac"], [class~="bg-brand-lilacSoft"], [class~="bg-brand-lilacSection"] {
-      background-color:#2B1B32 !important;
+    .bg-brand-lilac, .bg-brand-lilacSoft, .bg-brand-lilacSection,
+    .bg-brand-lilacSoft\/80, .bg-brand-turquoiseSoft, .bg-brand-turquoiseSoft\/80 {
+      background-color: #211A26 !important;
     }
-    #loja .editorial-card {
-      background:#24192B !important;
-      border-color:rgba(190,143,197,.2) !important;
-      box-shadow:0 16px 38px rgba(0,0,0,.22) !important;
-    }
-    #loja .editorial-card:hover { border-color:rgba(54,158,157,.55) !important; }
-    #loja .editorial-card > div:last-child { color:var(--dark-text); }
-    #sobre .rounded-3xl.overflow-hidden,
+    #hours-list, .hours-row { background-color: #211A26; }
+    #loja .editorial-card, #sobre .rounded-3xl.overflow-hidden,
     #contato .rounded-3xl.p-3, #contato .rounded-3xl.p-4 {
-      background:#2B1B32 !important;
-      border-color:var(--dark-border) !important;
+      background-color: #211A26;
+      border-color: rgba(212,223,101,.14);
+      box-shadow: 0 18px 46px rgba(0,0,0,.28);
     }
-    #hours-list { background:#24192B !important; border:1px solid var(--dark-border); }
-    .hours-row { border-color:var(--dark-border) !important; }
-    #store-status-pill { color:#E8F6D8 !important; }
-    #inicio .inline-flex.items-center.gap-3.px-3\.5 {
-      background:rgba(54,158,157,.13) !important;
-      border-color:rgba(54,158,157,.35) !important;
+
+    .text-brand-dark, .text-brand-medium, .text-brand-textDark { color: #F4EDF5 !important; }
+    .text-brand-textMuted { color: #B8AEBB !important; }
+    .text-brand-turquoise, .text-teal-800 { color: #59C7C1 !important; }
+    #sobre p, #loja p, #contato p, #sobre li, #loja li, #contato li,
+    #hours-list, .hours-row { color: #D5CBD8; }
+    #header a, #mobile-menu a { color: #F4EDF5; }
+    #header a:hover, #mobile-menu a:hover { color: #D4DF65 !important; }
+
+    .bg-brand-medium, .bg-brand-dark { color: #FFFFFF; }
+    .bg-brand-turquoise { color: #081313; }
+    .bg-brand-lime { color: #17121B; }
+    .border-brand-medium\/10, .border-brand-medium\/15, .border-brand-medium\/25 {
+      border-color: rgba(212,223,101,.18) !important;
     }
-    #inicio .hero-arch-frame { box-shadow:0 28px 70px rgba(0,0,0,.38) !important; }
-    #inicio .floating-badge { background:#2B1B32 !important; border-color:rgba(54,158,157,.5) !important; }
-    #contato .bg-brand-medium { background:#64116C !important; }
-    a[class*="bg-brand-medium"] { background-color:#64116C !important; }
-    a[class*="bg-brand-medium"]:hover { background-color:#4F0D57 !important; }
-    [class*="border-brand-medium"] { border-color:var(--dark-border) !important; }
-    [class*="text-purple-100"] { color:#D8C9DE !important; }
-    [class*="text-teal-200"] { color:#8DD6D0 !important; }
-    [class*="bg-brand-turquoiseSoft"] { background-color:rgba(54,158,157,.13) !important; }
-    [class*="text-brand-turquoise"] { color:#69C5C0 !important; }
-    svg.text-brand-textDark { color:#D4DF65 !important; opacity:.16 !important; }
-    #contato iframe { filter:saturate(.82) brightness(.88); }
+    .shadow-soft, .shadow-card { box-shadow: 0 16px 42px rgba(0,0,0,.28) !important; }
+    a:focus-visible, button:focus-visible { outline-color: #D4DF65; }
+    ::selection { background: rgba(54,158,157,.42); color: #FFFFFF; }
     @media (prefers-reduced-motion: reduce) {
-      .floating-badge { animation:none !important; }
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
     }
 
   </style>
