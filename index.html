@@ -27,10 +27,10 @@
               medium: '#704486',
               hover: '#5C3470',
               lilac: '#F5F0F8',
-              lilacSoft: '#FAF7FC',
-              lilacSection: '#F9F7FB',
+              lilacSoft: '#EFE7F5',
+              lilacSection: '#EAE0F2',
               turquoise: '#14B8A6',
-              turquoiseSoft: '#E6FAF7',
+              turquoiseSoft: '#D7F5F0',
               lime: '#A3E635',
               greenAccent: '#22C55E',
               textDark: '#1E1922',
@@ -43,9 +43,9 @@
             sans: ['Inter', 'sans-serif']
           },
           boxShadow: {
-            'soft': '0 10px 35px -10px rgba(56, 32, 68, 0.07)',
-            'card': '0 14px 40px -12px rgba(56, 32, 68, 0.08)',
-            'pill': '0 6px 20px -4px rgba(112, 68, 134, 0.28)'
+            'soft': '0 10px 35px -10px rgba(56, 32, 68, 0.11)',
+            'card': '0 16px 42px -12px rgba(56, 32, 68, 0.14)',
+            'pill': '0 6px 22px -4px rgba(112, 68, 134, 0.34)'
           }
         }
       }
@@ -62,7 +62,7 @@
     body {
       font-family: 'Inter', sans-serif;
       color: #1E1922;
-      background-color: #FFFFFF;
+      background-color: #F5F0F8;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       overflow-x: hidden;
@@ -73,12 +73,12 @@
       letter-spacing: -0.025em;
     }
 
-    /* Gradiente sutil da seção Hero em branco, roxo suave e turquesa delicado */
+    /* Gradiente rico em lilás, roxo e turquesa com pouquíssimo branco */
     .hero-gradient {
       background:
-        radial-gradient(circle at 8% 18%, rgba(245, 240, 248, 0.85) 0%, rgba(255, 255, 255, 0) 48%),
-        radial-gradient(circle at 92% 85%, rgba(20, 184, 166, 0.12) 0%, rgba(255, 255, 255, 0) 45%),
-        linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 100%);
+        radial-gradient(circle at 12% 16%, rgba(112, 68, 134, 0.14) 0%, rgba(245, 240, 248, 0) 48%),
+        radial-gradient(circle at 88% 82%, rgba(20, 184, 166, 0.22) 0%, rgba(245, 240, 248, 0) 46%),
+        linear-gradient(160deg, #EFE7F5 0%, #F5F0F8 55%, #E4F4F1 100%);
     }
 
     /* Arco superior elegante da foto principal do Hero */
@@ -158,26 +158,26 @@
     }
   </style>
 </head>
-<body class="bg-white text-brand-textDark selection:bg-brand-medium selection:text-white">
+<body class="bg-brand-lilac text-brand-textDark selection:bg-brand-medium selection:text-white">
 
   <!-- =========================================================
        A. CABEÇALHO (HEADER FIXO/STICKY)
   ========================================================== -->
-  <header id="header" class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-purple-900/[0.06] transition-shadow duration-300">
+  <header id="header" class="sticky top-0 z-50 w-full bg-brand-lilac/95 backdrop-blur-md border-b border-brand-medium/15 transition-shadow duration-300">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
       
-      <!-- Logo Metamorfose Modas (Roxo principal + Turquesa secundário + detalhe verde/amarelo-lima) -->
+      <!-- Logo Metamorfose Modas -->
       <a href="#inicio" class="flex items-center gap-3 group focus:outline-none" aria-label="Metamorfose Modas - Ir para o início">
-        <div class="w-10 h-10 rounded-xl bg-brand-lilac flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+        <div class="w-10 h-10 rounded-xl bg-brand-dark flex items-center justify-center shadow-soft transition-transform duration-300 group-hover:scale-105">
           <svg class="w-6 h-6" viewBox="0 0 36 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M16.5 15.2C14.2 8.2 6.8 3.5 3.2 6.2C0.2 8.5 2.4 15.6 9.6 17.2C12.5 17.8 15.1 16.8 16.5 15.2Z" fill="#704486"/>
-            <path d="M16.2 17.4C12.2 17.5 6.4 20.4 7.5 24.5C8.4 27.8 13.8 26.8 16.1 21.8C16.7 20.3 16.6 18.7 16.2 17.4Z" fill="#14B8A6"/>
-            <path d="M19.5 15.2C21.8 8.2 29.2 3.5 32.8 6.2C35.8 8.5 33.6 15.6 26.4 17.2C23.5 17.8 20.9 16.8 19.5 15.2Z" fill="#382044"/>
-            <path d="M19.8 17.4C23.8 17.5 29.6 20.4 28.5 24.5C27.6 27.8 22.2 26.8 19.9 21.8C19.3 20.3 19.4 18.7 19.8 17.4Z" fill="#14B8A6"/>
+            <path d="M16.5 15.2C14.2 8.2 6.8 3.5 3.2 6.2C0.2 8.5 2.4 15.6 9.6 17.2C12.5 17.8 15.1 16.8 16.5 15.2Z" fill="#D8BBE8"/>
+            <path d="M16.2 17.4C12.2 17.5 6.4 20.4 7.5 24.5C8.4 27.8 13.8 26.8 16.1 21.8C16.7 20.3 16.6 18.7 16.2 17.4Z" fill="#2DD4BF"/>
+            <path d="M19.5 15.2C21.8 8.2 29.2 3.5 32.8 6.2C35.8 8.5 33.6 15.6 26.4 17.2C23.5 17.8 20.9 16.8 19.5 15.2Z" fill="#FFFFFF"/>
+            <path d="M19.8 17.4C23.8 17.5 29.6 20.4 28.5 24.5C27.6 27.8 22.2 26.8 19.9 21.8C19.3 20.3 19.4 18.7 19.8 17.4Z" fill="#2DD4BF"/>
             <circle cx="9.2" cy="10.2" r="1.3" fill="#A3E635"/>
             <circle cx="26.8" cy="10.2" r="1.3" fill="#22C55E"/>
-            <rect x="17.2" y="10.5" width="1.6" height="13.5" rx="0.8" fill="#382044"/>
-            <path d="M17.4 10.5C16.8 8.4 15.4 7.2 14.3 6.8M18.6 10.5C19.2 8.4 20.6 7.2 21.7 6.8" stroke="#382044" stroke-width="1.2" stroke-linecap="round"/>
+            <rect x="17.2" y="10.5" width="1.6" height="13.5" rx="0.8" fill="#FFFFFF"/>
+            <path d="M17.4 10.5C16.8 8.4 15.4 7.2 14.3 6.8M18.6 10.5C19.2 8.4 20.6 7.2 21.7 6.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/>
           </svg>
         </div>
         <div class="flex flex-col leading-none">
@@ -195,7 +195,7 @@
         <a href="#sobre" data-section="sobre" class="nav-link text-sm font-medium text-brand-textMuted hover:text-brand-medium transition-colors py-2">Sobre</a>
         <a href="#loja" data-section="loja" class="nav-link text-sm font-medium text-brand-textMuted hover:text-brand-medium transition-colors py-2">Loja</a>
         <a href="#contato" data-section="contato" class="nav-link text-sm font-medium text-brand-textMuted hover:text-brand-medium transition-colors py-2">Contato</a>
-        <span id="nav-indicator" aria-hidden="true" class="absolute bottom-0 left-0 h-[2px] bg-gradient-to-r from-brand-medium to-brand-turquoise rounded-full opacity-0 pointer-events-none"></span>
+        <span id="nav-indicator" aria-hidden="true" class="absolute bottom-0 left-0 h-[2.5px] bg-gradient-to-r from-brand-medium to-brand-turquoise rounded-full opacity-0 pointer-events-none"></span>
       </nav>
 
       <!-- CTA Direita Desktop + Botão Mobile -->
@@ -216,7 +216,7 @@
         <button
           id="mobile-menu-btn"
           type="button"
-          class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-brand-dark hover:bg-brand-lilac focus:outline-none transition-colors"
+          class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl bg-brand-lilacSoft text-brand-dark hover:bg-brand-lilacSection focus:outline-none transition-colors"
           aria-controls="mobile-menu"
           aria-expanded="false"
           aria-label="Abrir menu de navegação"
@@ -232,12 +232,12 @@
     </div>
 
     <!-- Gaveta / Dropdown Mobile -->
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-purple-900/10 shadow-soft">
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-lilacSoft border-b border-brand-medium/15 shadow-soft">
       <div class="px-6 pt-3 pb-6 space-y-2">
-        <a href="#inicio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-brand-dark hover:bg-brand-lilac transition-colors">Início</a>
-        <a href="#sobre" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-brand-textMuted hover:text-brand-dark hover:bg-brand-lilac transition-colors">Sobre</a>
-        <a href="#loja" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-brand-textMuted hover:text-brand-dark hover:bg-brand-lilac transition-colors">Loja</a>
-        <a href="#contato" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-brand-textMuted hover:text-brand-dark hover:bg-brand-lilac transition-colors">Contato</a>
+        <a href="#inicio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-brand-dark hover:bg-brand-lilacSection transition-colors">Início</a>
+        <a href="#sobre" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-brand-textMuted hover:text-brand-dark hover:bg-brand-lilacSection transition-colors">Sobre</a>
+        <a href="#loja" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-brand-textMuted hover:text-brand-dark hover:bg-brand-lilacSection transition-colors">Loja</a>
+        <a href="#contato" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-brand-textMuted hover:text-brand-dark hover:bg-brand-lilacSection transition-colors">Contato</a>
         <div class="pt-3">
           <a
             href="https://wa.me/553436623426?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Metamorfose%20Modas%20e%20gostaria%20de%20ver%20as%20novidades."
@@ -259,15 +259,15 @@
     <!-- =========================================================
          B. SEÇÃO PRINCIPAL — HERO
     ========================================================== -->
-    <section id="inicio" class="hero-gradient relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 bg-white">
+    <section id="inicio" class="hero-gradient relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
           
           <!-- Coluna Esquerda: Textos e CTA -->
           <div class="lg:col-span-6 space-y-6 reveal is-visible">
-            <div class="inline-flex items-center gap-3">
-              <span class="w-7 h-[2px] bg-gradient-to-r from-brand-medium to-brand-turquoise rounded-full"></span>
-              <span class="text-xs font-semibold tracking-[0.18em] text-brand-medium uppercase">
+            <div class="inline-flex items-center gap-3 px-3.5 py-1.5 rounded-full bg-brand-turquoiseSoft/80 border border-brand-turquoise/25">
+              <span class="w-2 h-2 rounded-full bg-brand-lime"></span>
+              <span class="text-[11px] font-semibold tracking-[0.18em] text-brand-dark uppercase">
                 METAMORFOSE MODAS · ARAXÁ, MG
               </span>
             </div>
@@ -298,21 +298,21 @@
           <!-- Coluna Direita: Fotografia Editorial com Arco e Selo Flutuante -->
           <div class="lg:col-span-6 flex justify-center lg:justify-end reveal is-visible">
             <div class="relative w-full max-w-[440px] sm:max-w-[460px]">
-              <div class="absolute -bottom-4 -right-4 w-48 h-48 bg-brand-lilac rounded-3xl -z-10" aria-hidden="true"></div>
-              <div class="absolute top-12 -left-4 w-28 h-28 bg-brand-turquoiseSoft rounded-full -z-10" aria-hidden="true"></div>
+              <div class="absolute -bottom-4 -right-4 w-48 h-48 bg-brand-medium/15 rounded-3xl -z-10" aria-hidden="true"></div>
+              <div class="absolute top-12 -left-4 w-28 h-28 bg-brand-turquoise/20 rounded-full -z-10" aria-hidden="true"></div>
 
-              <div class="hero-arch-frame overflow-hidden bg-brand-lilac shadow-card aspect-[4/4.6] relative ring-1 ring-brand-turquoise/20">
+              <div class="hero-arch-frame overflow-hidden bg-brand-lilacSection shadow-card aspect-[4/4.6] relative ring-2 ring-brand-turquoise/35">
                 <img
                   src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
                   alt="Moda feminina elegante na Metamorfose Modas em Araxá"
                   class="w-full h-full object-cover object-center"
-                  onerror="this.onerror=null;this.src='https://placehold.co/800x920/F5F0F8/382044?text=Metamorfose+Modas';"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x920/EAE0F2/382044?text=Metamorfose+Modas';"
                 />
               </div>
 
-              <div id="hero-badge" class="floating-badge absolute bottom-5 -left-3 sm:-left-6 bg-white/95 backdrop-blur-sm px-4 py-3 rounded-2xl shadow-card border border-brand-turquoise/25 flex items-center gap-2.5">
-                <span class="w-2.5 h-2.5 rounded-full bg-brand-lime ring-4 ring-brand-turquoiseSoft"></span>
-                <span class="text-xs sm:text-sm font-semibold text-brand-dark tracking-tight">Estilo para ser você</span>
+              <div id="hero-badge" class="floating-badge absolute bottom-5 -left-3 sm:-left-6 bg-brand-dark text-white px-4 py-3 rounded-2xl shadow-card border border-brand-turquoise/40 flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-lime ring-4 ring-brand-turquoise/25"></span>
+                <span class="text-xs sm:text-sm font-semibold tracking-tight">Estilo para ser você</span>
               </div>
             </div>
           </div>
@@ -324,20 +324,21 @@
     <!-- =========================================================
          C. SEÇÃO SOBRE A LOJA
     ========================================================== -->
-    <section id="sobre" class="py-20 lg:py-28 bg-white">
+    <section id="sobre" class="py-20 lg:py-28 bg-brand-lilacSoft border-t border-brand-medium/10">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
           <div class="lg:col-span-6 order-2 lg:order-1 reveal">
             <div class="relative max-w-[480px] mx-auto lg:mx-0">
-              <div class="absolute -top-4 -left-4 w-3/4 h-3/4 bg-brand-turquoiseSoft rounded-3xl -z-10" aria-hidden="true"></div>
-              <div class="rounded-3xl overflow-hidden shadow-card bg-brand-lilac aspect-[4/4.2] ring-1 ring-brand-medium/10">
+              <div class="absolute -top-4 -left-4 w-3/4 h-3/4 bg-brand-turquoise/20 rounded-3xl -z-10" aria-hidden="true"></div>
+              <div class="absolute -bottom-4 -right-4 w-2/3 h-2/3 bg-brand-medium/15 rounded-3xl -z-10" aria-hidden="true"></div>
+              <div class="rounded-3xl overflow-hidden shadow-card bg-brand-lilacSection aspect-[4/4.2] ring-2 ring-brand-medium/20">
                 <img
                   src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=900&q=85"
                   alt="Interior iluminado e acolhedor da boutique Metamorfose Modas"
                   class="w-full h-full object-cover object-center"
                   loading="lazy"
-                  onerror="this.onerror=null;this.src='https://placehold.co/800x840/E6FAF7/382044?text=Boutique+Metamorfose+Modas';"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x840/D7F5F0/382044?text=Boutique+Metamorfose+Modas';"
                 />
               </div>
             </div>
@@ -345,7 +346,7 @@
 
           <div class="lg:col-span-6 order-1 lg:order-2 space-y-6 reveal">
             <div class="inline-flex items-center gap-3">
-              <span class="w-7 h-[2px] bg-brand-turquoise rounded-full"></span>
+              <span class="w-7 h-[2.5px] bg-brand-turquoise rounded-full"></span>
               <span class="text-xs font-semibold tracking-[0.18em] text-brand-medium uppercase">
                 SOBRE A LOJA
               </span>
@@ -365,7 +366,7 @@
             </div>
 
             <div class="pt-2 flex items-center gap-2">
-              <span class="inline-block w-14 h-1 rounded-full bg-gradient-to-r from-brand-medium to-brand-turquoise"></span>
+              <span class="inline-block w-16 h-1.5 rounded-full bg-gradient-to-r from-brand-medium to-brand-turquoise"></span>
               <span class="w-2 h-2 rounded-full bg-brand-lime"></span>
             </div>
           </div>
@@ -377,12 +378,12 @@
     <!-- =========================================================
          D. SEÇÃO DE INSPIRAÇÃO (LOJA)
     ========================================================== -->
-    <section id="loja" class="py-20 lg:py-28 bg-white border-t border-b border-brand-lilac">
+    <section id="loja" class="py-20 lg:py-28 bg-brand-lilacSection border-t border-brand-medium/10">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         
         <div class="max-w-2xl space-y-4 mb-12 lg:mb-14 reveal">
           <div class="inline-flex items-center gap-3">
-            <span class="w-7 h-[2px] bg-brand-medium rounded-full"></span>
+            <span class="w-7 h-[2.5px] bg-gradient-to-r from-brand-medium to-brand-turquoise rounded-full"></span>
             <span class="text-xs font-semibold tracking-[0.18em] text-brand-medium uppercase">
               INSPIRAÇÃO EM CADA DETALHE
             </span>
@@ -399,18 +400,18 @@
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-8">
           
-          <article style="transition-delay: 0ms;" class="editorial-card bg-white rounded-3xl overflow-hidden shadow-soft border border-brand-turquoise/20 flex flex-col reveal">
+          <article style="transition-delay: 0ms;" class="editorial-card bg-brand-lilacSoft rounded-3xl overflow-hidden shadow-soft border border-brand-turquoise/30 flex flex-col reveal">
             <div class="aspect-[4/3.4] overflow-hidden bg-brand-lilac">
               <img
                 src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=85"
                 alt="Arara com seleção de roupas elegantes e paleta suave"
                 class="w-full h-full object-cover object-center"
                 loading="lazy"
-                onerror="this.onerror=null;this.src='https://placehold.co/800x680/F5F0F8/382044?text=Novas+possibilidades';"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x680/EAE0F2/382044?text=Novas+possibilidades';"
               />
             </div>
             <div class="p-6 sm:p-7 flex-1 flex flex-col justify-center">
-              <span class="text-[11px] font-semibold tracking-[0.16em] text-teal-700 uppercase mb-1.5 flex items-center gap-1.5">
+              <span class="text-[11px] font-semibold tracking-[0.16em] text-teal-800 uppercase mb-1.5 flex items-center gap-1.5">
                 <span class="w-1.5 h-1.5 rounded-full bg-brand-turquoise"></span>
                 <span>COLEÇÃO &amp; CURADORIA</span>
               </span>
@@ -420,14 +421,14 @@
             </div>
           </article>
 
-          <article style="transition-delay: 110ms;" class="editorial-card bg-white rounded-3xl overflow-hidden shadow-soft border border-brand-medium/15 flex flex-col reveal">
+          <article style="transition-delay: 110ms;" class="editorial-card bg-brand-lilacSoft rounded-3xl overflow-hidden shadow-soft border border-brand-medium/25 flex flex-col reveal">
             <div class="aspect-[4/3.4] overflow-hidden bg-brand-lilac">
               <img
                 src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=85"
                 alt="Editorial de moda feminina moderna e autêntica"
                 class="w-full h-full object-cover object-top"
                 loading="lazy"
-                onerror="this.onerror=null;this.src='https://placehold.co/800x680/F5F0F8/382044?text=Seu+jeito+de+vestir';"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x680/EAE0F2/382044?text=Seu+jeito+de+vestir';"
               />
             </div>
             <div class="p-6 sm:p-7 flex-1 flex flex-col justify-center">
@@ -441,18 +442,18 @@
             </div>
           </article>
 
-          <article style="transition-delay: 220ms;" class="editorial-card bg-white rounded-3xl overflow-hidden shadow-soft border border-brand-turquoise/20 flex flex-col reveal">
+          <article style="transition-delay: 220ms;" class="editorial-card bg-brand-lilacSoft rounded-3xl overflow-hidden shadow-soft border border-brand-turquoise/30 flex flex-col reveal">
             <div class="aspect-[4/3.4] overflow-hidden bg-brand-lilac">
               <img
                 src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=800&q=85"
                 alt="Detalhes da boutique e atmosfera acolhedora de moda"
                 class="w-full h-full object-cover object-center"
                 loading="lazy"
-                onerror="this.onerror=null;this.src='https://placehold.co/800x680/F5F0F8/382044?text=Expressao+em+cada+escolha';"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x680/EAE0F2/382044?text=Expressao+em+cada+escolha';"
               />
             </div>
             <div class="p-6 sm:p-7 flex-1 flex flex-col justify-center">
-              <span class="text-[11px] font-semibold tracking-[0.16em] text-teal-700 uppercase mb-1.5 flex items-center gap-1.5">
+              <span class="text-[11px] font-semibold tracking-[0.16em] text-teal-800 uppercase mb-1.5 flex items-center gap-1.5">
                 <span class="w-1.5 h-1.5 rounded-full bg-brand-turquoise"></span>
                 <span>ATMOSFERA</span>
               </span>
@@ -469,13 +470,13 @@
     <!-- =========================================================
          E. SEÇÃO DE AVALIAÇÕES
     ========================================================== -->
-    <section aria-labelledby="avaliacoes-heading" class="py-20 lg:py-24 bg-white">
+    <section aria-labelledby="avaliacoes-heading" class="py-20 lg:py-24 bg-brand-lilac border-t border-brand-medium/10">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           
           <div class="lg:col-span-6 space-y-4 reveal">
             <div class="inline-flex items-center gap-3">
-              <span class="w-7 h-[2px] bg-brand-turquoise rounded-full"></span>
+              <span class="w-7 h-[2.5px] bg-brand-turquoise rounded-full"></span>
               <span class="text-xs font-semibold tracking-[0.18em] text-brand-medium uppercase">
                 AVALIAÇÕES NO GOOGLE
               </span>
@@ -491,10 +492,10 @@
           </div>
 
           <div class="lg:col-span-6 flex lg:justify-end reveal">
-            <div class="w-full max-w-md bg-white rounded-3xl p-8 sm:p-10 shadow-card border border-brand-turquoise/25">
+            <div class="w-full max-w-md bg-brand-dark text-white rounded-3xl p-8 sm:p-10 shadow-card border border-brand-turquoise/35">
               <div class="flex items-baseline gap-3.5">
-                <span class="font-display font-extrabold text-5xl sm:text-6xl text-brand-dark tracking-tight">4,7</span>
-                <span class="text-sm sm:text-base font-medium text-brand-textMuted leading-snug">
+                <span class="font-display font-extrabold text-5xl sm:text-6xl text-white tracking-tight">4,7</span>
+                <span class="text-sm sm:text-base font-medium text-purple-200/85 leading-snug">
                   de 5 estrelas<br />no Google
                 </span>
               </div>
@@ -507,8 +508,8 @@
                 <svg class="w-6 h-6 text-brand-gold fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
               </div>
 
-              <p class="text-sm font-medium text-brand-textMuted flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-brand-turquoise"></span>
+              <p class="text-sm font-medium text-teal-200 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brand-lime"></span>
                 <span>Com base em 51 avaliações</span>
               </p>
             </div>
@@ -521,14 +522,14 @@
     <!-- =========================================================
          F. SEÇÃO LOCALIZAÇÃO E CONTATO
     ========================================================== -->
-    <section id="contato" class="py-20 lg:py-28 bg-white border-t border-brand-lilac">
+    <section id="contato" class="py-20 lg:py-28 bg-brand-lilacSoft border-t border-brand-medium/10">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 items-center">
           
           <!-- Lado Esquerdo: Informações, Instagram em destaque e Botão Como Chegar -->
           <div class="lg:col-span-5 space-y-6 reveal">
             <div class="inline-flex items-center gap-3">
-              <span class="w-7 h-[2px] bg-gradient-to-r from-brand-medium to-brand-turquoise rounded-full"></span>
+              <span class="w-7 h-[2.5px] bg-gradient-to-r from-brand-medium to-brand-turquoise rounded-full"></span>
               <span class="text-xs font-semibold tracking-[0.18em] text-brand-medium uppercase">
                 VENHA NOS ENCONTRAR
               </span>
@@ -542,7 +543,7 @@
             <div class="space-y-5 pt-2">
               <!-- Endereço -->
               <div class="flex items-start gap-4">
-                <div class="w-11 h-11 rounded-2xl bg-brand-lilac shadow-soft flex items-center justify-center shrink-0 text-brand-medium">
+                <div class="w-11 h-11 rounded-2xl bg-brand-medium text-white shadow-soft flex items-center justify-center shrink-0">
                   <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                     <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -559,7 +560,7 @@
 
               <!-- Telefone Clicável -->
               <div class="flex items-start gap-4">
-                <div class="w-11 h-11 rounded-2xl bg-brand-turquoiseSoft shadow-soft flex items-center justify-center shrink-0 text-teal-700">
+                <div class="w-11 h-11 rounded-2xl bg-brand-turquoiseSoft shadow-soft flex items-center justify-center shrink-0 text-teal-800 border border-brand-turquoise/30">
                   <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                   </svg>
@@ -577,7 +578,7 @@
 
               <!-- Instagram Oficial em Destaque -->
               <div class="flex items-start gap-4">
-                <div class="w-11 h-11 rounded-2xl bg-brand-medium text-white shadow-soft flex items-center justify-center shrink-0">
+                <div class="w-11 h-11 rounded-2xl bg-brand-dark text-white shadow-soft flex items-center justify-center shrink-0 border border-brand-turquoise/35">
                   <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <rect x="3" y="3" width="18" height="18" rx="5" ry="5" />
                     <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
@@ -590,10 +591,10 @@
                     href="https://www.instagram.com/metamorfosemodaoficial/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="mt-1 inline-flex items-center gap-1.5 bg-white hover:bg-brand-turquoiseSoft text-brand-dark font-semibold text-sm px-3.5 py-1.5 rounded-full border border-brand-turquoise/40 shadow-soft transition-colors"
+                    class="mt-1 inline-flex items-center gap-1.5 bg-brand-turquoiseSoft hover:bg-brand-turquoise/25 text-brand-dark font-semibold text-sm px-3.5 py-1.5 rounded-full border border-brand-turquoise/45 shadow-soft transition-colors"
                   >
                     <span>@metamorfosemodaoficial</span>
-                    <span class="text-teal-700" aria-hidden="true">↗</span>
+                    <span class="text-teal-800" aria-hidden="true">↗</span>
                   </a>
                 </div>
               </div>
@@ -617,7 +618,7 @@
 
           <!-- Lado Direito: Cartão do Mapa Interativo -->
           <div class="lg:col-span-7 reveal">
-            <div class="bg-white rounded-3xl p-3 sm:p-4 shadow-card border border-brand-turquoise/20">
+            <div class="bg-brand-lilacSection rounded-3xl p-3 sm:p-4 shadow-card border border-brand-turquoise/30">
               <div class="rounded-2xl overflow-hidden bg-brand-lilac h-[300px] sm:h-[340px] relative">
                 <iframe
                   title="Mapa de localização da Metamorfose Modas em Araxá, MG"
@@ -637,7 +638,7 @@
                   href="https://www.google.com/maps/search/?api=1&query=R.+Jose+Carlos+Pedro+Grande+1195+Arax%C3%A1+MG"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1 font-semibold text-brand-medium hover:text-teal-700 transition-colors"
+                  class="inline-flex items-center gap-1 font-semibold text-brand-medium hover:text-teal-800 transition-colors"
                 >
                   <span>Abrir no Google Maps</span>
                   <span aria-hidden="true">↗</span>
@@ -653,13 +654,13 @@
     <!-- =========================================================
          G. SEÇÃO HORÁRIO DE FUNCIONAMENTO
     ========================================================== -->
-    <section aria-labelledby="horarios-heading" class="py-20 lg:py-24 bg-white border-t border-brand-lilac">
+    <section aria-labelledby="horarios-heading" class="py-20 lg:py-24 bg-brand-lilac border-t border-brand-medium/10">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
           
           <div class="lg:col-span-5 space-y-4 reveal">
             <div class="inline-flex items-center gap-3">
-              <span class="w-7 h-[2px] bg-brand-turquoise rounded-full"></span>
+              <span class="w-7 h-[2.5px] bg-brand-turquoise rounded-full"></span>
               <span class="text-xs font-semibold tracking-[0.18em] text-brand-medium uppercase">
                 HORÁRIOS DA LOJA
               </span>
@@ -673,64 +674,66 @@
               Confira os horários para visitar a Metamorfose Modas.
             </p>
 
-            <div id="store-status-pill" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-lilac text-brand-textMuted text-xs font-semibold transition-colors">
+            <div id="store-status-pill" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-lilacSoft text-brand-textMuted text-xs font-semibold transition-colors border border-brand-medium/15">
               <span id="store-status-dot" class="w-2 h-2 rounded-full bg-brand-medium"></span>
               <span id="store-status-text">Verificando horário...</span>
             </div>
           </div>
 
           <div class="lg:col-span-7 reveal">
-            <div class="divide-y divide-purple-900/[0.08] border-t border-b border-purple-900/[0.08]" id="hours-list">
-              
-              <div data-day="1" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSoft/60">
-                <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
-                  Segunda-feira
-                </span>
-                <span class="day-time font-medium text-brand-textMuted">09:00 às 18:00</span>
-              </div>
+            <div class="bg-brand-lilacSoft/80 rounded-3xl p-2 sm:p-4 border border-brand-medium/15 shadow-soft">
+              <div class="divide-y divide-brand-medium/12" id="hours-list">
+                
+                <div data-day="1" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSection">
+                  <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
+                    Segunda-feira
+                  </span>
+                  <span class="day-time font-medium text-brand-textMuted">09:00 às 18:00</span>
+                </div>
 
-              <div data-day="2" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSoft/60">
-                <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
-                  Terça-feira
-                </span>
-                <span class="day-time font-medium text-brand-textMuted">09:00 às 18:00</span>
-              </div>
+                <div data-day="2" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSection">
+                  <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
+                    Terça-feira
+                  </span>
+                  <span class="day-time font-medium text-brand-textMuted">09:00 às 18:00</span>
+                </div>
 
-              <div data-day="3" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSoft/60">
-                <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
-                  Quarta-feira
-                </span>
-                <span class="day-time font-medium text-brand-textMuted">09:00 às 18:00</span>
-              </div>
+                <div data-day="3" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSection">
+                  <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
+                    Quarta-feira
+                  </span>
+                  <span class="day-time font-medium text-brand-textMuted">09:00 às 18:00</span>
+                </div>
 
-              <div data-day="4" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSoft/60">
-                <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
-                  Quinta-feira
-                </span>
-                <span class="day-time font-medium text-brand-textMuted">09:00 às 18:00</span>
-              </div>
+                <div data-day="4" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSection">
+                  <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
+                    Quinta-feira
+                  </span>
+                  <span class="day-time font-medium text-brand-textMuted">09:00 às 18:00</span>
+                </div>
 
-              <div data-day="5" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSoft/60">
-                <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
-                  Sexta-feira
-                </span>
-                <span class="day-time font-medium text-brand-textMuted">09:00 às 18:00</span>
-              </div>
+                <div data-day="5" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSection">
+                  <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
+                    Sexta-feira
+                  </span>
+                  <span class="day-time font-medium text-brand-textMuted">09:00 às 18:00</span>
+                </div>
 
-              <div data-day="6" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSoft/60">
-                <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
-                  Sábado
-                </span>
-                <span class="day-time font-medium text-brand-textMuted">09:00 às 13:00</span>
-              </div>
+                <div data-day="6" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSection">
+                  <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
+                    Sábado
+                  </span>
+                  <span class="day-time font-medium text-brand-textMuted">09:00 às 13:00</span>
+                </div>
 
-              <div data-day="0" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSoft/60">
-                <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
-                  Domingo
-                </span>
-                <span class="day-time font-medium text-brand-textMuted">Fechado</span>
-              </div>
+                <div data-day="0" class="hours-row py-4 px-3 rounded-xl flex items-center justify-between text-sm sm:text-base transition-colors hover:bg-brand-lilacSection">
+                  <span class="day-name font-medium text-brand-textDark flex items-center gap-2.5">
+                    Domingo
+                  </span>
+                  <span class="day-time font-medium text-brand-textMuted">Fechado</span>
+                </div>
 
+              </div>
             </div>
           </div>
 
@@ -746,7 +749,7 @@
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Conversar com a Metamorfose Modas no WhatsApp"
-    class="whatsapp-fab fab-hidden fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-40 inline-flex items-center gap-2.5 bg-brand-dark hover:bg-brand-medium text-white px-4 py-3.5 rounded-full shadow-card border border-brand-turquoise/30 group"
+    class="whatsapp-fab fab-hidden fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-40 inline-flex items-center gap-2.5 bg-brand-dark hover:bg-brand-medium text-white px-4 py-3.5 rounded-full shadow-card border border-brand-turquoise/35 group"
   >
     <span class="w-2.5 h-2.5 rounded-full bg-brand-lime shrink-0"></span>
     <svg class="w-5 h-5 text-brand-turquoise shrink-0 transition-transform duration-300 group-hover:scale-110" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -1014,7 +1017,7 @@
 
           if (dayTimeEl) {
             dayTimeEl.classList.remove('text-brand-textMuted');
-            dayTimeEl.classList.add('font-semibold', 'text-teal-700');
+            dayTimeEl.classList.add('font-semibold', 'text-teal-800');
           }
         }
 
@@ -1035,7 +1038,7 @@
             statusDot.className = 'w-2 h-2 rounded-full bg-brand-greenAccent animate-pulse';
             statusText.textContent = 'Aberto agora';
           } else {
-            statusPill.className = 'inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-lilac text-brand-textMuted text-xs font-semibold';
+            statusPill.className = 'inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-lilacSoft text-brand-textMuted text-xs font-semibold border border-brand-medium/15';
             statusDot.className = 'w-2 h-2 rounded-full bg-brand-turquoise';
             statusText.textContent = 'Fechado no momento';
           }
