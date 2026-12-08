@@ -23,19 +23,19 @@
         extend: {
           colors: {
             brand: {
-              dark: '#382044',
-              medium: '#704486',
-              hover: '#5C3470',
-              lilac: '#F5F0F8',
-              lilacSoft: '#EFE7F5',
-              lilacSection: '#EAE0F2',
-              turquoise: '#14B8A6',
-              turquoiseSoft: '#D7F5F0',
-              lime: '#A3E635',
-              greenAccent: '#22C55E',
-              textDark: '#1E1922',
-              textMuted: '#5E5763',
-              gold: '#EAB308'
+              dark: '#4B1454',
+              medium: '#64116C',
+              hover: '#4F0D57',
+              lilac: '#FBF8FC',
+              lilacSoft: '#F5EEF7',
+              lilacSection: '#EEE4F1',
+              turquoise: '#369E9D',
+              turquoiseSoft: '#E3F2F0',
+              lime: '#D4DF65',
+              greenAccent: '#83C85B',
+              textDark: '#281D2B',
+              textMuted: '#6A5E6D',
+              gold: '#D4B94F'
             }
           },
           fontFamily: {
@@ -157,6 +157,143 @@
         transition: none;
       }
     }
+
+
+    /* REDESIGN VTX — acabamento editorial, sem alterar conteúdo ou destinos */
+    :root {
+      --brand-purple: #64116C;
+      --brand-turquoise: #369E9D;
+      --brand-green: #83C85B;
+      --brand-lime: #D4DF65;
+      --ink: #281D2B;
+      --muted: #6A5E6D;
+      --paper: #FBF8FC;
+    }
+
+    html { scroll-padding-top: 92px; }
+    body { background: var(--paper); }
+    ::selection { background: rgba(100,17,108,.18); color: var(--ink); }
+    a, button { -webkit-tap-highlight-color: transparent; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--brand-turquoise);
+      outline-offset: 4px;
+      border-radius: 12px;
+    }
+
+    #header {
+      background: rgba(251,248,252,.88);
+      border-bottom-color: rgba(100,17,108,.12);
+      box-shadow: 0 8px 30px rgba(54,25,60,.045);
+    }
+    #header > div:first-child { min-height: 82px; }
+    #desktop-nav { gap: clamp(1.1rem, 2.2vw, 2rem); }
+    #desktop-nav .nav-link { letter-spacing: .015em; }
+    #mobile-menu { box-shadow: 0 18px 30px rgba(54,25,60,.09); }
+
+    .hero-gradient {
+      isolation: isolate;
+      background-color: #F7F0F8;
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260' fill='none'%3E%3Cg transform='translate(52,48) rotate(-14)' fill='%231E1922' fill-opacity='.075'%3E%3Cpath d='M16.5 15.2C14.2 8.2 6.8 3.5 3.2 6.2C.2 8.5 2.4 15.6 9.6 17.2C12.5 17.8 15.1 16.8 16.5 15.2Z'/%3E%3Cpath d='M16.2 17.4C12.2 17.5 6.4 20.4 7.5 24.5C8.4 27.8 13.8 26.8 16.1 21.8C16.7 20.3 16.6 18.7 16.2 17.4Z'/%3E%3Cpath d='M19.5 15.2C21.8 8.2 29.2 3.5 32.8 6.2C35.8 8.5 33.6 15.6 26.4 17.2C23.5 17.8 20.9 16.8 19.5 15.2Z'/%3E%3Cpath d='M19.8 17.4C23.8 17.5 29.6 20.4 28.5 24.5C27.6 27.8 22.2 26.8 19.9 21.8C19.3 20.3 19.4 18.7 19.8 17.4Z'/%3E%3Crect x='17.2' y='10.5' width='1.6' height='13.5' rx='.8'/%3E%3C/g%3E%3Cg transform='translate(178,168) rotate(18) scale(.85)' fill='%231E1922' fill-opacity='.06'%3E%3Cpath d='M16.5 15.2C14.2 8.2 6.8 3.5 3.2 6.2C.2 8.5 2.4 15.6 9.6 17.2C12.5 17.8 15.1 16.8 16.5 15.2Z'/%3E%3Cpath d='M16.2 17.4C12.2 17.5 6.4 20.4 7.5 24.5C8.4 27.8 13.8 26.8 16.1 21.8C16.7 20.3 16.6 18.7 16.2 17.4Z'/%3E%3Cpath d='M19.5 15.2C21.8 8.2 29.2 3.5 32.8 6.2C35.8 8.5 33.6 15.6 26.4 17.2C23.5 17.8 20.9 16.8 19.5 15.2Z'/%3E%3Cpath d='M19.8 17.4C23.8 17.5 29.6 20.4 28.5 24.5C27.6 27.8 22.2 26.8 19.9 21.8C19.3 20.3 19.4 18.7 19.8 17.4Z'/%3E%3Crect x='17.2' y='10.5' width='1.6' height='13.5' rx='.8'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(ellipse at 8% 12%, rgba(100,17,108,.14), transparent 42%),
+        radial-gradient(ellipse at 92% 86%, rgba(54,158,157,.19), transparent 42%),
+        linear-gradient(135deg, #F3EAF5 0%, #FBF8FC 52%, #EAF5F2 100%);
+      background-repeat: repeat, no-repeat, no-repeat, no-repeat;
+    }
+    #inicio { padding-top: clamp(3.5rem, 7vw, 6.5rem); padding-bottom: clamp(4.5rem, 8vw, 7.5rem); }
+    #inicio .max-w-6xl { position: relative; z-index: 1; }
+    #inicio h1 { max-width: 12ch; font-size: clamp(2.7rem, 5vw, 4.5rem); line-height: 1.04; letter-spacing: -.055em; }
+    #inicio .hero-arch-frame {
+      border-radius: 48% 48% 26px 26px;
+      box-shadow: 0 28px 70px rgba(62,29,69,.18);
+      ring: none;
+    }
+    #inicio .hero-arch-frame img { transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+    #inicio .hero-arch-frame:hover img { transform: scale(1.035); }
+    #inicio .inline-flex.items-center.gap-3.px-3\.5 {
+      box-shadow: 0 8px 24px rgba(54,158,157,.10);
+      letter-spacing: .08em;
+    }
+    #inicio .floating-badge {
+      box-shadow: 0 16px 38px rgba(48,19,54,.24);
+      border-radius: 999px;
+      padding: .9rem 1.2rem;
+    }
+
+    main > section:not(#inicio) { position: relative; }
+    #sobre, #loja, #contato { padding-top: clamp(4.5rem, 8vw, 7rem); padding-bottom: clamp(4.5rem, 8vw, 7rem); }
+    #sobre { background: linear-gradient(180deg, #F5EEF7 0%, #FBF8FC 100%); }
+    #sobre .rounded-3xl.overflow-hidden { border-radius: 28px; box-shadow: 0 24px 60px rgba(62,29,69,.13); }
+    #sobre h2, #loja h2, #contato h2, #horarios-heading, #avaliacoes-heading {
+      letter-spacing: -.045em;
+      line-height: 1.12;
+    }
+    #sobre p { max-width: 58ch; }
+
+    #loja { background: linear-gradient(180deg, #EEE4F1 0%, #F7F1F8 100%); }
+    #loja .editorial-card {
+      border: 1px solid rgba(100,17,108,.12);
+      border-radius: 26px;
+      box-shadow: 0 14px 38px rgba(62,29,69,.075);
+      transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    }
+    #loja .editorial-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(54,158,157,.5);
+      box-shadow: 0 24px 48px rgba(62,29,69,.13);
+    }
+    #loja .editorial-card > div:first-child { aspect-ratio: 4 / 4.25; }
+    #loja .editorial-card img { filter: saturate(.92); }
+    #loja .editorial-card h3 { letter-spacing: -.025em; }
+
+    section[aria-labelledby="avaliacoes-heading"] {
+      background: radial-gradient(circle at 90% 15%, rgba(54,158,157,.10), transparent 35%), #FBF8FC;
+    }
+    section[aria-labelledby="avaliacoes-heading"] .bg-brand-dark {
+      background: linear-gradient(140deg, #4B1454 0%, #64116C 58%, #3C1745 100%);
+      border: 1px solid rgba(212,223,101,.28);
+      border-radius: 28px;
+      box-shadow: 0 24px 55px rgba(62,29,69,.20);
+    }
+
+    #contato { background: linear-gradient(180deg, #F5EEF7 0%, #EEE4F1 100%); }
+    #contato .bg-brand-medium { box-shadow: 0 10px 24px rgba(100,17,108,.18); }
+    #contato .rounded-3xl.p-3, #contato .rounded-3xl.p-4 {
+      border-radius: 28px;
+      box-shadow: 0 22px 55px rgba(62,29,69,.12);
+    }
+    #contato iframe { filter: saturate(.85); }
+
+    section[aria-labelledby="horarios-heading"] {
+      background: #FBF8FC;
+    }
+    #hours-list { overflow: hidden; border-radius: 20px; }
+    .hours-row { padding-top: 1.1rem; padding-bottom: 1.1rem; }
+    #store-status-pill { letter-spacing: .015em; }
+
+    footer {
+      background: linear-gradient(135deg, #3D1245 0%, #4B1454 58%, #2F1236 100%);
+      border-top: 3px solid var(--brand-turquoise);
+    }
+    footer a:hover { text-decoration: none; }
+    .whatsapp-fab {
+      box-shadow: 0 14px 36px rgba(39,18,44,.25);
+      border-color: rgba(54,158,157,.55);
+    }
+
+    @media (max-width: 767px) {
+      #header > div:first-child { min-height: 72px; }
+      #inicio { padding-top: 3rem; }
+      #inicio h1 { max-width: 13ch; font-size: clamp(2.55rem, 11vw, 3.5rem); }
+      #inicio .hero-arch-frame { border-radius: 46% 46% 22px 22px; }
+      #inicio .floating-badge { left: .5rem; bottom: .75rem; }
+      #loja .editorial-card > div:first-child { aspect-ratio: 16 / 11; }
+      .hours-row { gap: .75rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+
   </style>
 </head>
 <body class="bg-brand-lilac text-brand-textDark selection:bg-brand-medium selection:text-white">
@@ -171,12 +308,12 @@
       <a href="#inicio" class="flex items-center gap-3 group focus:outline-none" aria-label="Metamorfose Modas - Ir para o início">
         <div class="w-10 h-10 rounded-xl bg-brand-dark flex items-center justify-center shadow-soft transition-transform duration-300 group-hover:scale-105">
           <svg class="w-6 h-6" viewBox="0 0 36 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M16.5 15.2C14.2 8.2 6.8 3.5 3.2 6.2C0.2 8.5 2.4 15.6 9.6 17.2C12.5 17.8 15.1 16.8 16.5 15.2Z" fill="#D8BBE8"/>
-            <path d="M16.2 17.4C12.2 17.5 6.4 20.4 7.5 24.5C8.4 27.8 13.8 26.8 16.1 21.8C16.7 20.3 16.6 18.7 16.2 17.4Z" fill="#2DD4BF"/>
+            <path d="M16.5 15.2C14.2 8.2 6.8 3.5 3.2 6.2C0.2 8.5 2.4 15.6 9.6 17.2C12.5 17.8 15.1 16.8 16.5 15.2Z" fill="#D4DF65"/>
+            <path d="M16.2 17.4C12.2 17.5 6.4 20.4 7.5 24.5C8.4 27.8 13.8 26.8 16.1 21.8C16.7 20.3 16.6 18.7 16.2 17.4Z" fill="#369E9D"/>
             <path d="M19.5 15.2C21.8 8.2 29.2 3.5 32.8 6.2C35.8 8.5 33.6 15.6 26.4 17.2C23.5 17.8 20.9 16.8 19.5 15.2Z" fill="#FFFFFF"/>
-            <path d="M19.8 17.4C23.8 17.5 29.6 20.4 28.5 24.5C27.6 27.8 22.2 26.8 19.9 21.8C19.3 20.3 19.4 18.7 19.8 17.4Z" fill="#2DD4BF"/>
-            <circle cx="9.2" cy="10.2" r="1.3" fill="#A3E635"/>
-            <circle cx="26.8" cy="10.2" r="1.3" fill="#22C55E"/>
+            <path d="M19.8 17.4C23.8 17.5 29.6 20.4 28.5 24.5C27.6 27.8 22.2 26.8 19.9 21.8C19.3 20.3 19.4 18.7 19.8 17.4Z" fill="#369E9D"/>
+            <circle cx="9.2" cy="10.2" r="1.3" fill="#D4DF65"/>
+            <circle cx="26.8" cy="10.2" r="1.3" fill="#83C85B"/>
             <rect x="17.2" y="10.5" width="1.6" height="13.5" rx="0.8" fill="#FFFFFF"/>
             <path d="M17.4 10.5C16.8 8.4 15.4 7.2 14.3 6.8M18.6 10.5C19.2 8.4 20.6 7.2 21.7 6.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/>
           </svg>
@@ -829,12 +966,12 @@
           <a href="#inicio" class="inline-flex items-center gap-3 group" aria-label="Metamorfose Modas - Topo">
             <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center">
               <svg class="w-6 h-6" viewBox="0 0 36 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <path d="M16.5 15.2C14.2 8.2 6.8 3.5 3.2 6.2C0.2 8.5 2.4 15.6 9.6 17.2C12.5 17.8 15.1 16.8 16.5 15.2Z" fill="#D8BBE8"/>
-                <path d="M16.2 17.4C12.2 17.5 6.4 20.4 7.5 24.5C8.4 27.8 13.8 26.8 16.1 21.8C16.7 20.3 16.6 18.7 16.2 17.4Z" fill="#2DD4BF"/>
+                <path d="M16.5 15.2C14.2 8.2 6.8 3.5 3.2 6.2C0.2 8.5 2.4 15.6 9.6 17.2C12.5 17.8 15.1 16.8 16.5 15.2Z" fill="#D4DF65"/>
+                <path d="M16.2 17.4C12.2 17.5 6.4 20.4 7.5 24.5C8.4 27.8 13.8 26.8 16.1 21.8C16.7 20.3 16.6 18.7 16.2 17.4Z" fill="#369E9D"/>
                 <path d="M19.5 15.2C21.8 8.2 29.2 3.5 32.8 6.2C35.8 8.5 33.6 15.6 26.4 17.2C23.5 17.8 20.9 16.8 19.5 15.2Z" fill="#FFFFFF"/>
-                <path d="M19.8 17.4C23.8 17.5 29.6 20.4 28.5 24.5C27.6 27.8 22.2 26.8 19.9 21.8C19.3 20.3 19.4 18.7 19.8 17.4Z" fill="#2DD4BF"/>
-                <circle cx="9.2" cy="10.2" r="1.3" fill="#A3E635"/>
-                <circle cx="26.8" cy="10.2" r="1.3" fill="#22C55E"/>
+                <path d="M19.8 17.4C23.8 17.5 29.6 20.4 28.5 24.5C27.6 27.8 22.2 26.8 19.9 21.8C19.3 20.3 19.4 18.7 19.8 17.4Z" fill="#369E9D"/>
+                <circle cx="9.2" cy="10.2" r="1.3" fill="#D4DF65"/>
+                <circle cx="26.8" cy="10.2" r="1.3" fill="#83C85B"/>
                 <rect x="17.2" y="10.5" width="1.6" height="13.5" rx="0.8" fill="#FFFFFF"/>
                 <path d="M17.4 10.5C16.8 8.4 15.4 7.2 14.3 6.8M18.6 10.5C19.2 8.4 20.6 7.2 21.7 6.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/>
               </svg>
@@ -918,7 +1055,7 @@
       <!-- Linha divisória discreta e Copyright -->
       <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-purple-200/65">
         <div class="space-y-2">
-          <p>2026 Todos os direitos reservados</p>
+          <p>© <span id="current-year">2026</span> Metamorfose Modas. Todos os direitos reservados.</p>
           <a
             href="https://www.instagram.com/vtxsites.ofc/"
             target="_blank"
@@ -955,8 +1092,9 @@
 
         mobileMenuBtn.setAttribute('aria-expanded', String(nextState));
         mobileMenu.classList.toggle('hidden', !nextState);
-        iconOpen.classList.toggle('hidden', nextState);
-        iconClose.classList.toggle('hidden', !nextState);
+        if (iconOpen) iconOpen.classList.toggle('hidden', nextState);
+        if (iconClose) iconClose.classList.toggle('hidden', !nextState);
+        mobileMenuBtn.setAttribute('aria-label', nextState ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
       }
 
       if (mobileMenuBtn && mobileMenu) {
@@ -964,6 +1102,12 @@
 
         mobileNavLinks.forEach((link) => {
           link.addEventListener('click', () => toggleMobileMenu(true));
+        });
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && mobileMenuBtn.getAttribute('aria-expanded') === 'true') {
+            toggleMobileMenu(true);
+            mobileMenuBtn.focus();
+          }
         });
       }
 
@@ -1054,7 +1198,8 @@
       handleScroll();
 
       try {
-        const now = new Date();
+        // Horário oficial de Araxá (America/Sao_Paulo), independente do fuso do visitante.
+        const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Sao_Paulo' }));
         const todayIndex = now.getDay();
         const currentMinutes = now.getHours() * 60 + now.getMinutes();
 
@@ -1100,7 +1245,10 @@
             statusText.textContent = 'Fechado no momento';
           }
         }
-      } catch (e) {}
+      } catch (error) { console.error('Não foi possível atualizar o status da loja:', error); }
+
+      const yearElement = document.getElementById('current-year');
+      if (yearElement) yearElement.textContent = String(new Date().getFullYear());
 
       const revealElements = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window) {
